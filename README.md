@@ -1,6 +1,6 @@
 KINICH RPG --- Discord Webhook Builder
 A browser-based Discord webhook builder for creating, previewing, and sending Discord messages with rich embeds.
-Live website: https://kinich-rpg.github.io/kinich-discord-webhook-builder/
+Live website: https://kinich-rpg.github.io/webhook-builder/
 Features
 Send a normal Discord message or a rich embed.
 Live Discord-style preview while editing.
